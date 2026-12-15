@@ -78,6 +78,7 @@ body {
 }
 
 /* do active and focus,hover states where it matters | not mobile */
+
 /*
  .navbar-list a:hover {
   background-color: var(--color-accents);
@@ -111,10 +112,12 @@ body {
   padding: 14px;
   font-size: 1rem;
 }
+
 .swiper {
   height: 550px;
   width: 100%;
 }
+
 .swiper-slide {
   position: relative;
   display: flex;
@@ -131,39 +134,39 @@ body {
   filter: brightness(85%);
   position: absolute;
 }
+
 .slide-content {
   z-index: 2;
-  text-align: center;
-  color: #ffffff;
+  color: #fff;
   max-width: 600px;
   text-align: left;
   padding: 24px 24px 74px;
   position: relative;
 }
-.accents {
-  margin: 9px 0px;
-}
+
 .slide-content h1 {
   font-size: 2.25rem;
   line-height: 1.15;
   margin: 0 0 15px;
 }
+
 .swiper-slide::after {
   content: "";
   position: absolute;
   inset: 0;
   background: linear-gradient(
     to top,
-    rgba(0, 0, 0, 0.8) 15%,
-    rgba(0, 0, 0, 0.4) 45%,
-    rgba(0, 0, 0, 0) 55%
+    rgb(0 0 0 / 80%) 15%,
+    rgb(0 0 0 / 40%) 45%,
+    rgb(0 0 0 / 0%) 55%
   );
   z-index: 1;
 }
+
 .description {
-  font-size: 1.15xrem;
+  font-size: 1.15rem;
   color: var(--color-text);
-  margin: 16px 0 16px;
+  margin: 16px 0;
 }
 
 .accents {
@@ -174,12 +177,13 @@ body {
   flex-wrap: wrap;
   gap: 8px;
 }
+
 .accents li {
   font-size: 0.87rem;
   padding: 5px 12px;
   border-radius: 99px;
   background: var(--color-primary);
-  border: 1px solid rgba(255, 255, 255, 0.35);
+  border: 1px solid rgb(255 255 255 / 0.35%);
   backdrop-filter: blur(4px);
 }
 
@@ -187,16 +191,20 @@ body {
 .swiper-button-next {
   display: none;
 }
+
 .swiper-pagination {
-  bottom: 20px !important;
+  bottom: 20px;
 }
+
 .swiper-pagination-bullet {
-  background: #fff;
+  background: white;
   opacity: 0.6;
 }
+
 .swiper-pagination-bullet-active {
   opacity: 1;
 }
+
 .btn {
   background: var(--color-accents);
   color: white;
@@ -207,4 +215,5 @@ body {
   font-size: 1rem;
   font-weight: bold;
   cursor: pointer;
+  text-decoration: none;
 }

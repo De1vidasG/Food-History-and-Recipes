@@ -6,7 +6,7 @@ hamburgerBtn.addEventListener("click", () => {
   hamburgerBtn.setAttribute("aria-expanded", String(isOpen));
 });
 
-const swiper = new Swiper(".swiper", {
+new Swiper(".swiper", {
   centeredSlides: true,
   pagination: {
     el: ".swiper-pagination",
