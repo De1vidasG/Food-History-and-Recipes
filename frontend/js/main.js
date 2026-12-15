@@ -1,7 +1,47 @@
-const hamburgerBtn = document.querySelector(".hamburger-btn");
-const hamburgerMenu = document.querySelector("#hamburger-menu");
+document.addEventListener("DOMContentLoaded", async () => {
+  const header = document.querySelector("#header-placeholder");
 
-hamburgerBtn.addEventListener("click", () => {
-  const isOpen = hamburgerMenu.classList.toggle("open");
-  hamburgerBtn.setAttribute("aria-expanded", String(isOpen));
+  if (header) {
+    try {
+      const response = await fetch("../templates/header.html");
+
+      if (!response.ok) {
+        throw new Error(`HTTP error: ${response.status}`);
+      }
+
+      header.innerHTML = await response.text();
+
+      const hamburgerBtn = document.querySelector(".hamburger-btn");
+      const hamburgerMenu = document.querySelector("#hamburger-menu");
+
+      if (hamburgerBtn && hamburgerMenu) {
+        hamburgerBtn.addEventListener("click", () => {
+          const isOpen = hamburgerMenu.classList.toggle("open");
+          hamburgerBtn.setAttribute("aria-expanded", String(isOpen));
+        });
+      }
+    } catch (error) {
+      console.error("Could not load header:", error);
+    }
+  }
+});
+
+/* global Swiper */
+
+new Swiper(".swiper", {
+  centeredSlides: true,
+  pagination: {
+    el: ".swiper-pagination",
+  },
+  /* autoplay: {
+    delay: 3500,
+    disableOnInteraction: false,
+  },
+  */
+
+  // Navigation arrows
+  navigation: {
+    nextEl: ".swiper-button-next",
+    prevEl: ".swiper-button-prev",
+  },
 });

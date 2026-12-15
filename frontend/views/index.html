@@ -10,6 +10,10 @@
       href="https://fonts.googleapis.com/css2?family=Agrave+Pro:wght@100..700&display=swap"
       rel="stylesheet"
     />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"
+    />
     <link rel="stylesheet" href="../css/main.css" />
     <link
       rel="icon"
@@ -20,50 +24,94 @@
   </head>
 
   <body>
-    <header class="navigation">
-      <div class="container">
-        <nav class="navbar">
-          <a class="navbar-brand" href="index.html">
+    <div id="header-placeholder"></div>
+    <main>
+      <div class="swiper">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide">
             <img
-              class="brand-image"
-              src="/public/assets/images/brand.png"
-              alt="brand logo"
+              class="swiper-img"
+              src="../../public/assets/images/mainslideritaly.jpg"
+              alt="view of italian city"
             />
-            <span class="brand-title">The Edible Atlas</span>
-          </a>
-
-          <button
-            class="hamburger-btn"
-            type="button"
-            aria-label="Toggle menu"
-            aria-expanded="false"
-          >
-            <i class="fa-solid fa-bars"></i>
-          </button>
-
-          <div id="hamburger-menu">
-            <ul class="navbar-list">
-              <li class="navbar-item">
-                <a href="map.html" aria-current="page">Map</a>
-              </li>
-              <li class="navbar-item"><a href="recipes.html">Recipes</a></li>
-              <li class="navbar-item"><a href="history.html">History</a></li>
-              <li class="navbar-item"><a href="about.html">About</a></li>
-            </ul>
-            <form class="navbar-search" action="#">
-              <input
-                class="search"
-                type="search"
-                placeholder="Search a country or a dish"
-              />
-              <button class="search-button" type="submit">
-                <i class="fa-solid fa-magnifying-glass"></i>
-              </button>
-            </form>
+            <div class="slide-content">
+              <h1>Italian Kitchen</h1>
+              <p class="description">
+                Authentic Italian recipes, simply explained
+              </p>
+              <ul class="accents">
+                <li>Olive oil</li>
+                <li>Fresh herbs</li>
+                <li>Cheese</li>
+                <li>Tomatoes</li>
+              </ul>
+              <a class="btn" aria-label="Explore italian cuisine" href="italy"
+                >Learn more</a
+              >
+            </div>
           </div>
-        </nav>
+          <div class="swiper-slide">
+            <img
+              class="swiper-img"
+              src="../../public/assets/images/chinaslider.jpg"
+              alt="view of chinese food "
+            />
+            <div class="slide-content">
+              <h1>Chinese Cuisine</h1>
+              <p class="description">
+                Chinese food is a deeply regional and varied culinary
+                tradition—ranging from fiery, numbing spices to sweet, or savory
+                flavors—built around staples like rice and noodles.
+              </p>
+              <ul class="accents">
+                <li>Chili oil</li>
+                <li>Noodles</li>
+                <li>Pork</li>
+                <li>Umami</li>
+              </ul>
+              <a
+                class="btn"
+                aria-label="Explore more of chinese cuisine"
+                href="china"
+                >Learn more</a
+              >
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <img
+              class="swiper-img"
+              src="../../public/assets/images/mexicanslider.jpg"
+              alt="view of mexican food "
+            />
+            <div class="slide-content">
+              <h1>Mexican Cookery</h1>
+              <p class="description">
+                Mexican cuisine is a vibrant, millennia-old culinary tradition
+                built on corn, beans, and chiles that blends ancient
+                Mesoamerican roots with Spanish and global influences across
+                diverse regional dishes.
+              </p>
+              <ul class="accents">
+                <li>Lime</li>
+                <li>Chiles</li>
+                <li>Tortilla</li>
+                <li>Beef</li>
+              </ul>
+              <a class="btn" aria-label="Explore mexican cuisine" href="mexico"
+                >Learn more</a
+              >
+            </div>
+          </div>
+          ...
+        </div>
+
+        <div class="swiper-pagination"></div>
+
+        <div class="swiper-button-prev"></div>
+        <div class="swiper-button-next"></div>
       </div>
-    </header>
+    </main>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
     <script src="../js/main.js"></script>
     <script
       src="https://kit.fontawesome.com/c9d0dda21e.js"
