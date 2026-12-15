@@ -26,22 +26,24 @@ document.addEventListener("DOMContentLoaded", async () => {
   }
 });
 
+const swiperContainer = document.getElementById("main-swiper");
 /* global Swiper */
-
-new Swiper(".swiper", {
-  centeredSlides: true,
-  pagination: {
-    el: ".swiper-pagination",
-  },
-  /* autoplay: {
+if (swiperContainer) {
+  new Swiper(swiperContainer, {
+    centeredSlides: true,
+    pagination: {
+      el: ".swiper-pagination",
+    },
+    /* autoplay: {
     delay: 3500,
     disableOnInteraction: false,
   },
   */
 
-  // Navigation arrows
-  navigation: {
-    nextEl: ".swiper-button-next",
-    prevEl: ".swiper-button-prev",
-  },
-});
+    // Navigation arrows
+    navigation: {
+      nextEl: ".swiper-button-next",
+      prevEl: ".swiper-button-prev",
+    },
+  });
+}
