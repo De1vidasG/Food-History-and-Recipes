@@ -113,6 +113,7 @@ body {
   padding: 14px;
   font-size: 1rem;
 }
+
 input::placeholder {
   font-size: 19px;
 }
@@ -172,7 +173,7 @@ input::placeholder {
   font-size: 1.15rem;
   color: var(--color-text);
   margin: 16px 0;
-  text-shadow: 0 1px 8px rgba(0, 0, 0, 0.85);
+  text-shadow: 0 1px 8px rgba(0, 0, 0, 85%);
   font-family: "Agrave Pro", "Times New Roman", serif;
 }
 
@@ -227,31 +228,38 @@ input::placeholder {
 
 /* DESKTOP VIEW STARTS HERE */
 
-@media (min-width: 1024px) {
+@media (width >= 1024px) {
   .hamburger-btn {
     display: none;
   }
+
   #hamburger-menu,
   #hamburger-menu.open {
     display: contents;
   }
+
   .navbar {
     display: grid;
     grid-template-columns: 1fr auto 1fr;
   }
+
   .navbar-list {
     display: flex;
     justify-content: center;
   }
+
   .navbar-search {
     justify-self: end;
   }
+
   .navbar-list li {
-    margin: 0px 13px;
+    margin: 0 13px;
   }
+
   .navbar-list a {
     font-size: 1.1rem;
   }
+
   .swiper-button-prev,
   .swiper-button-next {
     display: flex;
@@ -261,9 +269,11 @@ input::placeholder {
     border: 2px solid var(--color-primary);
     background-color: var(--color-accents);
   }
+
   .navbar-search {
     margin: 0;
   }
+
   .swiper-slide::after {
     background: linear-gradient(
       to right,
@@ -273,29 +283,37 @@ input::placeholder {
     );
     z-index: 1;
   }
+
   .swiper {
     --swiper-navigation-sides-offset: 20px;
   }
+
   .slide-content {
     padding: 64px 4px 64px 100px;
     max-width: 652px;
   }
+
   .search-button {
     padding: 11px;
   }
+
   .accents li {
     padding: 9px 20px;
   }
+
   .description {
     font-size: 1.25rem;
   }
+
   .slide-content h1 {
     font-size: 3.5rem;
   }
+
   .btn {
     padding: 10px 46px;
     font-size: 1.1rem;
   }
+
   input::placeholder {
     font-size: 15px;
   }
