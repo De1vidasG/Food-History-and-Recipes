@@ -5,7 +5,7 @@
 }
 
 body {
-  font-family: "Agrave Pro", "Times New Roman", serif;
+  font-family: "Nunito Sans", "Times New Roman", serif;
   font-weight: 700;
   font-style: normal;
 }
@@ -21,7 +21,7 @@ body {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  padding: 5px 15px;
+  padding: 2px 15px;
   justify-content: space-between;
 }
 
@@ -34,10 +34,11 @@ body {
 
 .brand-title {
   font-size: 1.5rem;
+  font-family: "Agrave Pro", "Times New Roman", serif;
 }
 
 .brand-image {
-  width: 65px;
+  width: 55px;
 }
 
 .hamburger-btn {
@@ -91,7 +92,7 @@ body {
   display: flex;
   justify-content: center;
   margin: 10px 0 16px;
-  gap: 10px;
+  gap: 5px;
 }
 
 .search {
@@ -111,6 +112,9 @@ body {
   cursor: pointer;
   padding: 14px;
   font-size: 1rem;
+}
+input::placeholder {
+  font-size: 19px;
 }
 
 .swiper {
@@ -145,6 +149,7 @@ body {
 }
 
 .slide-content h1 {
+  font-family: "Agrave Pro", "Times New Roman", serif;
   font-size: 2.25rem;
   line-height: 1.15;
   margin: 0 0 15px;
@@ -156,9 +161,9 @@ body {
   inset: 0;
   background: linear-gradient(
     to top,
-    rgb(0 0 0 / 80%) 15%,
-    rgb(0 0 0 / 40%) 45%,
-    rgb(0 0 0 / 0%) 55%
+    rgb(0 0 0 / 80%) 25%,
+    rgb(0 0 0 / 40%) 65%,
+    rgb(0 0 0 / 0%) 75%
   );
   z-index: 1;
 }
@@ -167,6 +172,8 @@ body {
   font-size: 1.15rem;
   color: var(--color-text);
   margin: 16px 0;
+  text-shadow: 0 1px 8px rgba(0, 0, 0, 0.85);
+  font-family: "Agrave Pro", "Times New Roman", serif;
 }
 
 .accents {
@@ -183,7 +190,7 @@ body {
   padding: 5px 12px;
   border-radius: 99px;
   background: var(--color-primary);
-  border: 1px solid rgb(255 255 255 / 0.35%);
+  border: 1px solid rgb(255 255 255 / 35%);
   backdrop-filter: blur(4px);
 }
 
@@ -207,7 +214,7 @@ body {
 
 .btn {
   background: var(--color-accents);
-  color: white;
+  color: var(--color-primary);
   border: none;
   border-radius: 999px;
   padding: 8px 38px;
@@ -243,6 +250,53 @@ body {
     margin: 0px 13px;
   }
   .navbar-list a {
-    font-size: 1.2rem;
+    font-size: 1.1rem;
+  }
+  .swiper-button-prev,
+  .swiper-button-next {
+    display: flex;
+    color: var(--color-primary);
+    padding: 8px 10px;
+    border-radius: 100%;
+    border: 2px solid var(--color-primary);
+    background-color: var(--color-accents);
+  }
+  .navbar-search {
+    margin: 0;
+  }
+  .swiper-slide::after {
+    background: linear-gradient(
+      to right,
+      rgb(0 0 0 / 80%) 5%,
+      rgb(0 0 0 / 40%) 35%,
+      rgb(0 0 0 / 0%) 55%
+    );
+    z-index: 1;
+  }
+  .swiper {
+    --swiper-navigation-sides-offset: 20px;
+  }
+  .slide-content {
+    padding: 64px 4px 64px 100px;
+    max-width: 652px;
+  }
+  .search-button {
+    padding: 11px;
+  }
+  .accents li {
+    padding: 9px 20px;
+  }
+  .description {
+    font-size: 1.25rem;
+  }
+  .slide-content h1 {
+    font-size: 3.5rem;
+  }
+  .btn {
+    padding: 10px 46px;
+    font-size: 1.1rem;
+  }
+  input::placeholder {
+    font-size: 15px;
   }
 }

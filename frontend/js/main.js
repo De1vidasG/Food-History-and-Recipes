@@ -34,11 +34,10 @@ if (swiperContainer) {
     pagination: {
       el: ".swiper-pagination",
     },
-    /* autoplay: {
-    delay: 3500,
-    disableOnInteraction: false,
-  },
-  */
+    autoplay: {
+      delay: 6500,
+      disableOnInteraction: true,
+    },
 
     // Navigation arrows
     navigation: {
